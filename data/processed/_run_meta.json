@@ -1,0 +1,21 @@
+{
+  "run_timestamp": "2025-12-25T21:12:26.092351",
+  "rows_in_orders_raw": 5,
+  "rows_in_users": 4,
+  "rows_out_analytics": 5,
+  "missing_created_at": 0,
+  "missing_amount": 1,
+  "country_match_rate": 1.0,
+  "unique_users": 4,
+  "date_range": {
+    "min": "2025-12-01 10:05:00+00:00",
+    "max": "2025-12-03 14:30:00+00:00"
+  },
+  "config": {
+    "outlier_method": "winsorize",
+    "outlier_limits": [
+      0.01,
+      0.99
+    ]
+  }
+}
